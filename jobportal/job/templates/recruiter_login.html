@@ -1,0 +1,78 @@
+{% load static %}
+{% block body %}
+
+{% include 'navigation.html' %}
+
+<marquee style= "font-family  : 'Monotype Corsiva'; font-size: 25px ; color: darkcyan ; background-color: black; font-weight: bold; margin-top: 1%; ">Recruiter_Login</marquee>
+<hr>
+
+<form class="container mt-5" method="post" enctype="multipart/form-data">
+    {% csrf_token %}
+
+    <div class="form-row">
+        <div class="form-group" col-md-6>
+            <label>First Name</label>
+            <input type="text" class="form-control" name="fname" placeholder="Enter First Name">
+        </div>
+        <div class="form-group" col-md-6>
+            <label>Last Name</label>
+            <input type="text" class="form-control" name="lname" placeholder="Enter Last Name">
+        </div>
+    </div>
+    <div class="form-row">
+        <div class="form-group" col-md-6>
+            <label>Contact</label>
+            <input type="text" class="form-control" name="contact" placeholder="Enter Contact Number">
+        </div>
+
+
+        <div class="form-group" col-md-6>
+            <label>Company</label>
+            <input type="text" class="form-control" name="Company" placeholder="Enter Your Company Name">
+        </div>
+
+        <div class="form-group" col-md-12>
+            <label>Email-ID</label>
+            <input type="text" class="form-control" name="email" placeholder="Enter Email Address">
+        </div>
+    </div>
+
+    <div class="form-row">
+        <div class="form-group" col-md-6>
+            <label>Password</label>
+            <input type="text" class="form-control" name="pwd" placeholder="Enter Password">
+        </div>
+        <div class="form-group" col-md-6>
+            <label>Confirm Password</label>
+            <input type="text" class="form-control" name="cpwd" placeholder="Enter Password Again">
+        </div>
+    </div>
+
+    <div class="form-row">
+        <div class="form-group col-md-6">
+            <label>Gender</label>
+            <div style="border:1px solid lightgrey; padding: 5px; border-radius: 6px;">
+            <div class="custom-control custom-radio custom-control-inline">
+
+                <input type="radio" id="customRadioInline1" name="gender" class="custom-control-input"  value="Male">
+                    <label class="custom-control-label" for="customRadioInline1">Male</label>
+                </div>
+
+            <div class="custom-control custom-radio custom-control-inline">    
+                    <input type="radio" id="customRadioInline2" name="gender" class="custom-control-input"  value="Female">
+                    <label class="custom-control-label" for="customRadioInline2">Female</label>
+
+                </div>
+            </div>
+        <div class="form-group col-md-6">
+            <label>Image</label>
+            <input type="file" class="form-control" name="image">
+        </div>
+            </div>
+        </div>
+
+    </div>
+<input type="submit" value="Submit" class ="btn btn-primary" style="width: 200px">
+</form>
+{% include 'footer.html' %}
+{% endblock  %}

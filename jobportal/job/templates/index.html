@@ -1,0 +1,91 @@
+{% load static %}
+
+{% block body %}
+{% include 'navigation.html' %}
+<style>
+    .container{
+        max-width: 90%
+    }
+    .content{
+        text-align :center;
+        position:absolute;
+        bottom:0;
+        background:rgba(0,0,0,0.5);
+        color:white;
+        height: 30px;
+        width:91%
+
+    }
+</style>
+<div class="container-fliud" style="margin-top:1%">
+    <img src="{% static 'images/globj1.jpg' %}" style="height:450px;width:100%">
+</div>
+
+<div class="container" style="background-color: black; height:650px; margin-top:3%">
+<h1 class="text-center text-white">---------OUR PLACED STUDENTS---------</h1>
+    <div class="row mt-3">
+        <div class="col-md-3">
+            <img src="{% static 'images/j6.jpg' %}" style=" width:100%; margin-top:5%; height: 200px;border-radius: 50%;">
+            <div class="content" >
+                <p>MicroSoft</p>     
+            </div>          
+        </div>
+
+        <div class="col-md-3">
+            <img src="{% static 'images/j2.jpg' %}" style=" width:100%; margin-top:5%; height: 200px;border-radius: 50%;">
+            <div class="content" >
+                <p>Meta</p>     
+            </div>          
+        </div>
+
+        <div class="col-md-3">
+            <img src="{% static 'images/j3.jpeg' %}" style=" width:100%; margin-top:5%; height: 200px;border-radius: 50%;">
+            <div class="content" >
+                <p>Oracle</p>     
+            </div>          
+        </div>
+
+        <div class="col-md-3">
+            <img src="{% static 'images/j4.jpg' %}" style=" width:100%; margin-top:5%; height: 200px;border-radius: 50%;">
+            <div class="content" >
+                <p>Foxconn</p>     
+            </div>          
+        </div>
+    </div>
+
+
+    <div class="row mt-3">
+        <div class="col-md-3">
+            <img src="{% static 'images/j5.jpg' %}" style=" width:100%; margin-top:5%; height: 200px;border-radius: 50%;">
+            <div class="content" >
+                <p>Dell</p>     
+            </div>          
+        </div>
+
+        <div class="col-md-3">
+            <img src="{% static 'images/j10.jpg' %}" style=" width:100%; margin-top:5%; height: 200px;border-radius: 50%;">
+            <div class="content" >
+                <p>TechMahindra</p>     
+            </div>          
+        </div>
+
+        <div class="col-md-3">
+            <img src="{% static 'images/j7.jpg' %}" style=" width:100%; margin-top:5%; height: 200px;border-radius: 50%;">
+            <div class="content" >
+                <p>MindTree</p>     
+            </div>          
+        </div>
+
+        <div class="col-md-3">
+            <img src="{% static 'images/j9.jpg' %}" style=" width:100%; margin-top:5%; height: 200px;border-radius: 50%;">
+            <div class="content" >
+                <p>CloudIO</p>     
+            </div>          
+        </div>
+    </div>
+
+</div>
+
+{% include 'footer.html' %}
+{% endblock %}
+
