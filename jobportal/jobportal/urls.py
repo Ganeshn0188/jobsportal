@@ -1,7 +1,11 @@
 """jobportal URL Configuration
 
 The `urlpatterns` list routes URLs to views. For more information please see:
+<<<<<<< HEAD
     https://docs.djangoproject.com/en/3.0/topics/http/urls/
+=======
+    https://docs.djangoproject.com/en/2.0/topics/http/urls/
+>>>>>>> e1897e4631bb5cf96f8d3c17dcbbe99544e3f68b
 Examples:
 Function views
     1. Add an import:  from my_app import views
@@ -13,6 +17,7 @@ Including another URLconf
     1. Import the include() function: from django.urls import include, path
     2. Add a URL to urlpatterns:  path('blog/', include('blog.urls'))
 """
+<<<<<<< HEAD
 # from django.contrib import admin
 # from django.urls import path
 
@@ -36,3 +41,11 @@ urlpatterns = [
 
 
 ]+static(settings.MEDIA_URL,document_root=settings.MEDIA_ROOT)
+=======
+from django.contrib import admin
+from django.urls import path
+
+urlpatterns = [
+    path('admin/', admin.site.urls),
+]
+>>>>>>> e1897e4631bb5cf96f8d3c17dcbbe99544e3f68b
